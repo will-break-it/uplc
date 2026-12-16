@@ -124,3 +124,7 @@ validator {
 ## License
 
 MIT — [Sponsors welcome](https://github.com/sponsors/will-break-it)
+
+## Author
+
+[Willi Wolff](https://williwolff.com)
